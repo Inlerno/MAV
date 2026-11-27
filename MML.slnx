@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MML.Core/MML.Core.csproj" />
+    <Project Path="src/MML.Runtime/MML.Runtime.csproj" />
+    <Project Path="src/MML.CLI/MML.CLI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MML.Foundation.Tests/MML.Foundation.Tests.csproj" />
+  </Folder>
+</Solution>
